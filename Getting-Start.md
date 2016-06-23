@@ -24,10 +24,15 @@ Server is started.  You could access http://localhost:3000/api/doc for documenta
 ```
 With iTerm in OSX, we could cmd+click the http://localhost:3000/api/doc to open it in browser.  Then we could use swagger-ui to test REST API.
 ![screenshot](http://g.recordit.co/vGCBztust9.gif)
+If you wan to restart the server when there is any source code change, please use below command:
+<pre>npm run start:watch</pre>
 # ESLint
 ```bash
 $ npm run lint
 ```
+And also we could provide another command: 
+<pre> npm run lint:watch</pre>
+This command will detect any source code change and lint again.  
 #Babel
 babel-node & babel-cli are used to support most of ES6 (even ES7) features.  But for performance issues, currently Proxy/Reflect can't be supported by Babel.  Below is used features by Babel:
 * import .. from ..
